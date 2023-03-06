@@ -1,0 +1,11 @@
+defect_type,confidence,location,severity,image_id
+crack,0.92,Section A-12,high,IMG_001
+corrosion,0.85,Section B-05,high,IMG_002
+discoloration,0.67,Section C-18,medium,IMG_003
+crack,0.78,Section A-08,medium,IMG_004
+deformation,0.91,Section D-22,high,IMG_005
+corrosion,0.45,Section B-11,low,IMG_006
+pitting,0.88,Section E-03,high,IMG_007
+discoloration,0.52,Section C-15,medium,IMG_008
+crack,0.95,Section A-20,high,IMG_009
+wear,0.71,Section F-07,medium,IMG_010
