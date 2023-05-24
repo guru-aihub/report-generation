@@ -187,3 +187,4 @@ This inspection identified {total_defects} potential defects across the inspecte
 {high_confidence} defects were detected with high confidence (≥80%), {medium_confidence} with medium confidence (50-79%), 
 and {low_confidence} with low confidence (<50%). The most common defect types include: {common_types}.
 Further investigation and remediation are recommended for high-confidence detections."""
+
