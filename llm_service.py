@@ -189,3 +189,4 @@ and {low_confidence} with low confidence (<50%). The most common defect types in
 Further investigation and remediation are recommended for high-confidence detections."""
 
 
+
