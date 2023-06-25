@@ -170,3 +170,4 @@ class ReportFormatter:
             "END OF REPORT",
             "=" * self.LINE_WIDTH
         ]
+
