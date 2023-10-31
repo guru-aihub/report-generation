@@ -188,3 +188,4 @@ This inspection identified {total_defects} potential defects across the inspecte
 and {low_confidence} with low confidence (<50%). The most common defect types include: {common_types}.
 Further investigation and remediation are recommended for high-confidence detections."""
 
+
