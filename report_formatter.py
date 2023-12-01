@@ -171,3 +171,4 @@ class ReportFormatter:
             "=" * self.LINE_WIDTH
         ]
 
+
